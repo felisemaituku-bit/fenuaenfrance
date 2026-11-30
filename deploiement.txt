@@ -1,0 +1,14 @@
+FENUA EN FRANCE — MISE EN LIGNE
+
+Les fichiers sont prêts à héberger.
+
+Étape indispensable (une seule fois) :
+1. Sur un ordinateur, ouvrir https://app.netlify.com/drop
+2. Décompresser ce ZIP.
+3. Glisser-déposer le dossier fenua_deploiement sur la page Netlify Drop.
+4. Netlify crée un lien public HTTPS.
+5. Ouvrir ce lien sur Android avec Chrome, puis Menu > Installer l'application (ou Ajouter à l'écran d'accueil).
+
+Aucune clé, aucun mot de passe ChatGPT et aucun compte bancaire ne doivent être transmis à l'assistant.
+
+Limites : prototype PWA, données enregistrées localement. Pas encore de comptes, serveur partagé, modération communautaire ni synchronisation cloud.
